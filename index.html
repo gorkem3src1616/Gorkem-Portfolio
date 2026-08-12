@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Görkem Sürücü — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =========================
+         NAVBAR
+         ========================= -->
+    <header class="navbar">
+        <a href="#home" class="logo">GS</a>
+
+        <nav class="nav-links">
+            <a href="#about">Hakkımda</a>
+            <a href="#projects">Projelerim</a>
+            <a href="#experience">Deneyim</a>
+            <a href="#contact">İletişim</a>
+        </nav>
+
+        <span class="availability">Müsait</span>
+    </header>
+
+
+    <!-- =========================
+         HERO
+         Fotoğraf / arka plan ayarı:
+         style.css içindeki .hero-visual bölümünden değiştir.
+         ========================= -->
+    <section id="home" class="hero">
+
+        <div class="hero-top">
+            <span>PORTFOLIO / 2026</span>
+            <span>Bilgisayar Programcısı</span>
+        </div>
+
+        <div class="hero-center">
+            <div class="hero-visual" id="heroVisual">
+                <div class="hero-shape shape-one"></div>
+                <div class="hero-shape shape-two"></div>
+                <div class="hero-shape shape-three"></div>
+                <div class="hero-noise"></div>
+            </div>
+
+            <div class="hero-name">
+                <h1>GÖRKEM</h1> <br><br>
+                <h1>SÜRÜCÜ</h1>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>WEB DEVELOPER / IT</span>
+            <span>Kaydırmaya Devam Et</span>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         ABOUT
+         ========================= -->
+    <section id="about" class="section about">
+        <div class="section-label">01 — Hakkımda</div>
+
+        <div class="about-grid">
+            <h2>Dijital Deneyimler<br>Tasarlıyorum.</h2>
+
+            <div class="about-text">
+                <p>
+                    Bilgisayar Programcılığı alanında kendimi geliştiren,
+                    web geliştirme ve yazılım teknolojileriyle ilgilenen
+                    bir geliştiriciyim.
+                </p>
+
+                <p>
+                    Öğrendiğim teknolojileri gerçek projelerde kullanarak
+                    kendimi geliştirmeye ve yeni şeyler üretmeye devam ediyorum.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================
+         PROJECT GALLERY
+         Görselleri BURADAN değiştir:
+         script.js içindeki PROJECTS dizisi.
+         ========================= -->
+    <section id="projects" class="projects section">
+
+        <div class="section-label">02 — SEÇİLİ ÇALIŞMALAR</div>
+
+        <div class="gallery">
+
+            <div class="gallery-list" id="projectList">
+                <!-- JavaScript burayı dolduracak -->
+            </div>
+
+            <div class="gallery-preview">
+                <div class="preview-frame">
+                    <img id="projectImage" src="" alt="Proje görseli">
+                    <div class="preview-overlay"></div>
+                    <span class="preview-number" id="projectNumber">01</span>
+                </div>
+
+                <div class="preview-caption">
+                    <span id="projectCategory">WEB DEVELOPMENT</span>
+                    <span>↗</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         EXPERIENCE
+         ========================= -->
+    <section id="experience" class="section experience">
+        <div class="section-label">03 — DENEYİM</div>
+
+        <div class="experience-list">
+
+            <div class="experience-row">
+                <span>2026</span>
+
+                <div>
+                    <h3>Bilgi İşlem Stajyeri</h3>
+                    <p>Belediye — Bilgi İşlem Birimi</p>
+                </div>
+            </div>
+
+            <div class="experience-row">
+                <span>NOW</span>
+
+                <div>
+                    <h3>Web Development</h3>
+                    <p>HTML / CSS / JavaScript / Node.js</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         CONTACT
+         ========================= -->
+    <section id="contact" class="section contact">
+        <div class="section-label">04 — İLETİŞİM</div>
+
+        <div class="contact-main">
+            <h2>Hadi Beraber<br>Çalışalım.</h2>
+
+            <!-- E-posta adresini buradan değiştir -->
+            <a class="email" href="mailto:gorkemsurucu1183@gmail.com">
+                gorkemsurucu1183@gmail.com
+            </a>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <span>© 2026 Görkem Sürücü</span>
+
+        <div>
+            <!-- Linkleri buradan değiştir -->
+            <a href="https://github.com/gorkem3src1616" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/gorkem-undefined-748967422/" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
